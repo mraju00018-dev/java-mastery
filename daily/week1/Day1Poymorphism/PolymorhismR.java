@@ -1,4 +1,5 @@
 package daily.week1.Day1Poymorphism;
+// Runtime Polymorphism !
 class Animal{
     public void sound(){
         System.out.println("Animal sound :#### ");
@@ -23,7 +24,7 @@ public class PolymorhismR {
 
         ani = new Cat();
         ani.sound();
-        
+
         ani = new Dog();
         ani.sound();
     }
