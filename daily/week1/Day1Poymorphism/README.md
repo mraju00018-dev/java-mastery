@@ -29,7 +29,7 @@ I also learned how a parent class reference can hold a child class object.
 - Method overloading
 - Method overriding
 - Parent class and child class references
-- Dynamic method dispatch
+-  
 
 ## My Learning
 
