@@ -1,3 +1,6 @@
+//Abstraction means hiding unnecessary implementation details and showing only the essential functionality to the user
+//We can't create a object for abstract class 
+// we must implement abstract  method in the abstract class which ever class is extending. 
 abstract class Employee{
     abstract void calculateSalary();
     public void displayCompany(){
