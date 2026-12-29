@@ -11,8 +11,7 @@ interface FunInte{
 // }
 public class FunctionalInterfaceDemo {
     public static void main(String[] args) {
-        FunInte obj =  ()->System.out.println("It is show time !!");
-        obj.show();
-         
+        FunInte obj =  ()->System.out.println("It is show time !1");
+         obj.show();
     }
 }
